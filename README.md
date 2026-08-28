@@ -1,4 +1,4 @@
-# 🇧🇷 Receitas Saudáveis Brasileiras
+# Receitas Saudáveis
 
 Buscador de receitas saudáveis brasileiras, com foco em pratos acessíveis, sucos, vitaminas, sobremesas leves e opções regionais (incluindo receitas nordestinas como cuscuz, tapioca e baião de dois).
 
