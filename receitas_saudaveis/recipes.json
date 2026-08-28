@@ -1,0 +1,1505 @@
+[
+    {
+        "id": 1,
+        "nome": "Salada de Quinoa com Legumes",
+        "categoria": "Almoço e Janta",
+        "tags": [
+            "Saudável",
+            "Vegetariano",
+            "Sem Glúten"
+        ],
+        "tempoPreparo": "25 min",
+        "porcoes": 2,
+        "calorias": "310 kcal",
+        "imagem": "img/imag-receitas/salada_quinoa.jpg",
+        "ingredientes": [
+            {
+                "nome": "Quinoa",
+                "quantidade": "1 xícara"
+            },
+            {
+                "nome": "Pepino picado",
+                "quantidade": "1 unidade"
+            },
+            {
+                "nome": "Tomate cereja",
+                "quantidade": "10 unidades"
+            },
+            {
+                "nome": "Cenoura ralada",
+                "quantidade": "1 unidade"
+            },
+            {
+                "nome": "Azeite de oliva",
+                "quantidade": "2 colheres de sopa"
+            },
+            {
+                "nome": "Limão",
+                "quantidade": "1 unidade"
+            },
+            {
+                "nome": "Sal e pimenta",
+                "quantidade": "a gosto"
+            }
+        ],
+        "modoPreparo": "Cozinhe a quinoa em água fervente por cerca de 15 minutos, até ficar macia, e escorra. Deixe esfriar. Em uma tigela grande, misture a quinoa com o pepino, tomate cereja e cenoura ralada. Tempere com azeite, suco de limão, sal e pimenta a gosto. Misture bem e sirva gelada."
+    },
+    {
+        "id": 2,
+        "nome": "Frango Grelhado com Batata Doce",
+        "categoria": "Almoço e Janta",
+        "tags": [
+            "Saudável",
+            "Rico em Proteína",
+            "Sem Glúten"
+        ],
+        "tempoPreparo": "35 min",
+        "porcoes": 2,
+        "calorias": "420 kcal",
+        "imagem": "img/imag-receitas/frango_grelhado.jpg",
+        "ingredientes": [
+            {
+                "nome": "Peito de frango",
+                "quantidade": "2 filés"
+            },
+            {
+                "nome": "Batata doce",
+                "quantidade": "2 unidades médias"
+            },
+            {
+                "nome": "Alho picado",
+                "quantidade": "2 dentes"
+            },
+            {
+                "nome": "Azeite de oliva",
+                "quantidade": "2 colheres de sopa"
+            },
+            {
+                "nome": "Páprica",
+                "quantidade": "1 colher de chá"
+            },
+            {
+                "nome": "Sal e pimenta",
+                "quantidade": "a gosto"
+            }
+        ],
+        "modoPreparo": "Corte a batata doce em rodelas e asse no forno a 200°C por cerca de 25 minutos, até dourar. Tempere o frango com alho, páprica, sal e pimenta. Grelhe em uma frigideira com um fio de azeite por cerca de 6 minutos de cada lado, até dourar e cozinhar por completo. Sirva o frango acompanhado das rodelas de batata doce."
+    },
+    {
+        "id": 3,
+        "nome": "Bowl de Açaí Fit",
+        "categoria": "Café da Manhã",
+        "tags": [
+            "Saudável",
+            "Vegetariano",
+            "Sem Açúcar Refinado"
+        ],
+        "tempoPreparo": "10 min",
+        "porcoes": 1,
+        "calorias": "280 kcal",
+        "imagem": "img/imag-receitas/bowl_de_Acai.jpg",
+        "ingredientes": [
+            {
+                "nome": "Polpa de açaí congelada (sem açúcar)",
+                "quantidade": "1 pacote (100g)"
+            },
+            {
+                "nome": "Banana",
+                "quantidade": "1 unidade"
+            },
+            {
+                "nome": "Granola sem açúcar",
+                "quantidade": "2 colheres de sopa"
+            },
+            {
+                "nome": "Morango picado",
+                "quantidade": "5 unidades"
+            },
+            {
+                "nome": "Mel ou xilitol",
+                "quantidade": "1 colher de chá (opcional)"
+            }
+        ],
+        "modoPreparo": "Bata a polpa de açaí com metade da banana no liquidificador até formar um creme espesso. Coloque em uma tigela. Cubra com o restante da banana fatiada, morangos e granola. Finalize com um fio de mel, se desejar."
+    },
+    {
+        "id": 4,
+        "nome": "Moqueca de Peixe Light",
+        "categoria": "Almoço e Janta",
+        "tags": [
+            "Saudável",
+            "Sem Glúten",
+            "Rico em Proteína"
+        ],
+        "tempoPreparo": "40 min",
+        "porcoes": 3,
+        "calorias": "380 kcal",
+        "imagem": "img/imag-receitas/moqueca_peixe.jpg",
+        "ingredientes": [
+            {
+                "nome": "Filé de peixe branco",
+                "quantidade": "500g"
+            },
+            {
+                "nome": "Leite de coco light",
+                "quantidade": "200ml"
+            },
+            {
+                "nome": "Pimentão vermelho e amarelo",
+                "quantidade": "1 de cada"
+            },
+            {
+                "nome": "Cebola fatiada",
+                "quantidade": "1 unidade"
+            },
+            {
+                "nome": "Tomate",
+                "quantidade": "2 unidades"
+            },
+            {
+                "nome": "Coentro picado",
+                "quantidade": "a gosto"
+            },
+            {
+                "nome": "Azeite de dendê",
+                "quantidade": "1 colher de sopa"
+            },
+            {
+                "nome": "Sal e limão",
+                "quantidade": "a gosto"
+            }
+        ],
+        "modoPreparo": "Tempere o peixe com sal e limão e deixe descansar por 15 minutos. Em uma panela, refogue a cebola, pimentões e tomate no azeite de dendê. Adicione o peixe e o leite de coco light, cozinhe em fogo médio por cerca de 15 minutos, sem mexer muito para o peixe não desmanchar. Finalize com coentro fresco e sirva."
+    },
+    {
+        "id": 5,
+        "nome": "Suco Verde Detox",
+        "categoria": "Sucos e Vitaminas",
+        "tags": [
+            "Saudável",
+            "Vegano",
+            "Detox"
+        ],
+        "tempoPreparo": "5 min",
+        "porcoes": 2,
+        "calorias": "90 kcal",
+        "imagem": "img/imag-receitas/suco_verde.jpg",
+        "ingredientes": [
+            {
+                "nome": "Couve",
+                "quantidade": "2 folhas"
+            },
+            {
+                "nome": "Maçã verde",
+                "quantidade": "1 unidade"
+            },
+            {
+                "nome": "Gengibre",
+                "quantidade": "1 pedaço pequeno"
+            },
+            {
+                "nome": "Limão",
+                "quantidade": "1 unidade"
+            },
+            {
+                "nome": "Água de coco",
+                "quantidade": "300ml"
+            }
+        ],
+        "modoPreparo": "Bata todos os ingredientes no liquidificador até ficar homogêneo. Coe se preferir uma textura mais líquida. Sirva gelado, de preferência logo após o preparo."
+    },
+    {
+        "id": 6,
+        "nome": "Salpicão de Frango Light",
+        "categoria": "Almoço e Janta",
+        "tags": [
+            "Saudável",
+            "Rico em Proteína"
+        ],
+        "tempoPreparo": "30 min",
+        "porcoes": 4,
+        "calorias": "260 kcal",
+        "imagem": "img/imag-receitas/salpicao_frango.jpg",
+        "ingredientes": [
+            {
+                "nome": "Peito de frango cozido e desfiado",
+                "quantidade": "300g"
+            },
+            {
+                "nome": "Cenoura ralada",
+                "quantidade": "1 unidade"
+            },
+            {
+                "nome": "Maçã picada",
+                "quantidade": "1 unidade"
+            },
+            {
+                "nome": "Uva passa",
+                "quantidade": "2 colheres de sopa"
+            },
+            {
+                "nome": "Iogurte natural desnatado",
+                "quantidade": "3 colheres de sopa"
+            },
+            {
+                "nome": "Mostarda",
+                "quantidade": "1 colher de chá"
+            },
+            {
+                "nome": "Sal e pimenta",
+                "quantidade": "a gosto"
+            }
+        ],
+        "modoPreparo": "Em uma tigela, misture o frango desfiado, cenoura, maçã e uva passa. À parte, misture o iogurte com a mostarda, sal e pimenta para formar o molho. Adicione o molho à mistura de frango e misture bem. Leve à geladeira por 15 minutos antes de servir."
+    },
+    {
+        "id": 7,
+        "nome": "Panqueca de Banana Fit",
+        "categoria": "Café da Manhã",
+        "tags": [
+            "Saudável",
+            "Vegetariano",
+            "Sem Açúcar Refinado"
+        ],
+        "tempoPreparo": "15 min",
+        "porcoes": 2,
+        "calorias": "220 kcal",
+        "imagem": "img/imag-receitas/panqueca_banana.jpg",
+        "ingredientes": [
+            {
+                "nome": "Banana madura",
+                "quantidade": "2 unidades"
+            },
+            {
+                "nome": "Ovos",
+                "quantidade": "2 unidades"
+            },
+            {
+                "nome": "Aveia em flocos",
+                "quantidade": "3 colheres de sopa"
+            },
+            {
+                "nome": "Canela em pó",
+                "quantidade": "1 pitada"
+            }
+        ],
+        "modoPreparo": "Amasse as bananas em uma tigela e misture com os ovos, aveia e canela até formar uma massa homogênea. Aqueça uma frigideira antiaderente e despeje pequenas porções da massa, dourando dos dois lados. Sirva quente, com frutas por cima se desejar."
+    },
+    {
+        "id": 8,
+        "nome": "Escondidinho de Batata Doce com Frango",
+        "categoria": "Almoço e Janta",
+        "tags": [
+            "Saudável",
+            "Sem Glúten"
+        ],
+        "tempoPreparo": "50 min",
+        "porcoes": 4,
+        "calorias": "350 kcal",
+        "imagem": "img/imag-receitas/escondidinho_banana.jpg",
+        "ingredientes": [
+            {
+                "nome": "Batata doce",
+                "quantidade": "4 unidades médias"
+            },
+            {
+                "nome": "Peito de frango desfiado",
+                "quantidade": "300g"
+            },
+            {
+                "nome": "Cebola picada",
+                "quantidade": "1 unidade"
+            },
+            {
+                "nome": "Tomate picado",
+                "quantidade": "2 unidades"
+            },
+            {
+                "nome": "Azeite de oliva",
+                "quantidade": "1 colher de sopa"
+            },
+            {
+                "nome": "Sal e cheiro-verde",
+                "quantidade": "a gosto"
+            }
+        ],
+        "modoPreparo": "Cozinhe a batata doce até ficar macia e amasse até formar um purê. Refogue a cebola e o tomate no azeite, adicione o frango desfiado e tempere com sal e cheiro-verde. Em um refratário, coloque metade do purê, depois o refogado de frango e cubra com o restante do purê. Leve ao forno preaquecido a 200°C por 15 minutos."
+    },
+    {
+        "id": 9,
+        "nome": "Feijão Tropeiro Light",
+        "categoria": "Almoço e Janta",
+        "tags": [
+            "Saudável",
+            "Rico em Fibras"
+        ],
+        "tempoPreparo": "30 min",
+        "porcoes": 4,
+        "calorias": "240 kcal",
+        "imagem": "img/imag-receitas/feijao_tropeiro.jpg",
+        "ingredientes": [
+            {
+                "nome": "Feijão carioca cozido",
+                "quantidade": "2 xícaras"
+            },
+            {
+                "nome": "Couve fatiada fina",
+                "quantidade": "1 maço"
+            },
+            {
+                "nome": "Alho picado",
+                "quantidade": "3 dentes"
+            },
+            {
+                "nome": "Cebola picada",
+                "quantidade": "1 unidade"
+            },
+            {
+                "nome": "Azeite de oliva",
+                "quantidade": "1 colher de sopa"
+            },
+            {
+                "nome": "Sal e pimenta",
+                "quantidade": "a gosto"
+            }
+        ],
+        "modoPreparo": "Refogue a cebola e o alho no azeite até dourar. Adicione o feijão já cozido e escorrido, mexendo bem para incorporar os temperos. Acrescente a couve fatiada e refogue por mais 3 minutos, até murchar levemente. Ajuste o sal e a pimenta e sirva quente."
+    },
+    {
+        "id": 10,
+        "nome": "Torta de Liquidificador de Legumes",
+        "categoria": "Almoço e Janta",
+        "tags": [
+            "Saudável",
+            "Vegetariano"
+        ],
+        "tempoPreparo": "45 min",
+        "porcoes": 6,
+        "calorias": "210 kcal",
+        "imagem": "img/imag-receitas/torta_legumes.jpg",
+        "ingredientes": [
+            {
+                "nome": "Ovos",
+                "quantidade": "3 unidades"
+            },
+            {
+                "nome": "Leite desnatado",
+                "quantidade": "1 xícara"
+            },
+            {
+                "nome": "Óleo de girassol",
+                "quantidade": "1/2 xícara"
+            },
+            {
+                "nome": "Farinha de aveia",
+                "quantidade": "1 xícara"
+            },
+            {
+                "nome": "Fermento em pó",
+                "quantidade": "1 colher de sopa"
+            },
+            {
+                "nome": "Abobrinha ralada",
+                "quantidade": "1 unidade"
+            },
+            {
+                "nome": "Cenoura ralada",
+                "quantidade": "1 unidade"
+            },
+            {
+                "nome": "Sal",
+                "quantidade": "a gosto"
+            }
+        ],
+        "modoPreparo": "No liquidificador, bata os ovos, leite, óleo, farinha de aveia, fermento e sal até obter uma massa lisa. Em uma tigela, misture a massa com a abobrinha e a cenoura raladas. Despeje em uma forma untada e leve ao forno preaquecido a 180°C por cerca de 35 minutos, até dourar."
+    },
+    {
+        "id": 11,
+        "nome": "Vitamina de Abacate Fit",
+        "categoria": "Sucos e Vitaminas",
+        "tags": [
+            "Saudável",
+            "Vegetariano",
+            "Sem Açúcar Refinado"
+        ],
+        "tempoPreparo": "5 min",
+        "porcoes": 2,
+        "calorias": "230 kcal",
+        "imagem": "img/imag-receitas/vitamina_abacate.jpg",
+        "ingredientes": [
+            {
+                "nome": "Abacate",
+                "quantidade": "1/2 unidade"
+            },
+            {
+                "nome": "Leite desnatado ou vegetal",
+                "quantidade": "300ml"
+            },
+            {
+                "nome": "Mel ou xilitol",
+                "quantidade": "1 colher de sopa"
+            },
+            {
+                "nome": "Gelo",
+                "quantidade": "a gosto"
+            }
+        ],
+        "modoPreparo": "Bata todos os ingredientes no liquidificador até obter um creme homogêneo. Sirva imediatamente, gelado."
+    },
+    {
+        "id": 12,
+        "nome": "Salada de Grão de Bico com Legumes",
+        "categoria": "Almoço e Janta",
+        "tags": [
+            "Saudável",
+            "Vegano",
+            "Rico em Fibras"
+        ],
+        "tempoPreparo": "20 min",
+        "porcoes": 3,
+        "calorias": "290 kcal",
+        "imagem": "img/imag-receitas/salada_grao_de_bico.jpg",
+        "ingredientes": [
+            {
+                "nome": "Grão de bico cozido",
+                "quantidade": "2 xícaras"
+            },
+            {
+                "nome": "Pepino picado",
+                "quantidade": "1 unidade"
+            },
+            {
+                "nome": "Tomate picado",
+                "quantidade": "2 unidades"
+            },
+            {
+                "nome": "Cebola roxa picada",
+                "quantidade": "1/2 unidade"
+            },
+            {
+                "nome": "Azeite de oliva",
+                "quantidade": "2 colheres de sopa"
+            },
+            {
+                "nome": "Limão",
+                "quantidade": "1 unidade"
+            },
+            {
+                "nome": "Sal e ervas",
+                "quantidade": "a gosto"
+            }
+        ],
+        "modoPreparo": "Misture o grão de bico, pepino, tomate e cebola roxa em uma tigela grande. Tempere com azeite, suco de limão, sal e ervas a gosto. Misture bem e deixe descansar por 10 minutos antes de servir, para os sabores se incorporarem."
+    },
+    {
+        "id": 13,
+        "nome": "Bolo de Cenoura Fit",
+        "categoria": "Sobremesa",
+        "tags": [
+            "Saudável",
+            "Sem Açúcar Refinado",
+            "Vegetariano"
+        ],
+        "tempoPreparo": "50 min",
+        "porcoes": 8,
+        "calorias": "180 kcal",
+        "imagem": "img/imag-receitas/bolo_cenoura.jpg",
+        "ingredientes": [
+            {
+                "nome": "Cenoura",
+                "quantidade": "3 unidades médias"
+            },
+            {
+                "nome": "Ovos",
+                "quantidade": "3 unidades"
+            },
+            {
+                "nome": "Óleo de coco ou girassol",
+                "quantidade": "1/2 xícara"
+            },
+            {
+                "nome": "Farinha de aveia",
+                "quantidade": "2 xícaras"
+            },
+            {
+                "nome": "Xilitol ou mel",
+                "quantidade": "1/2 xícara"
+            },
+            {
+                "nome": "Fermento em pó",
+                "quantidade": "1 colher de sopa"
+            }
+        ],
+        "modoPreparo": "Bata no liquidificador as cenouras, ovos, óleo e xilitol até formar um creme homogêneo. Em uma tigela, misture o creme com a farinha de aveia e o fermento, mexendo delicadamente. Despeje em uma forma untada e leve ao forno preaquecido a 180°C por cerca de 40 minutos, até que um palito saia limpo."
+    },
+    {
+        "id": 14,
+        "nome": "Caldo Verde Light",
+        "categoria": "Almoço e Janta",
+        "tags": [
+            "Saudável",
+            "Sem Glúten"
+        ],
+        "tempoPreparo": "35 min",
+        "porcoes": 4,
+        "calorias": "200 kcal",
+        "imagem": "img/imag-receitas/caldo_verde.jpg",
+        "ingredientes": [
+            {
+                "nome": "Batata",
+                "quantidade": "4 unidades"
+            },
+            {
+                "nome": "Couve fatiada fina",
+                "quantidade": "1 maço"
+            },
+            {
+                "nome": "Alho",
+                "quantidade": "2 dentes"
+            },
+            {
+                "nome": "Cebola",
+                "quantidade": "1 unidade"
+            },
+            {
+                "nome": "Azeite de oliva",
+                "quantidade": "1 colher de sopa"
+            },
+            {
+                "nome": "Peito de peru defumado (opcional)",
+                "quantidade": "100g"
+            },
+            {
+                "nome": "Sal e pimenta",
+                "quantidade": "a gosto"
+            }
+        ],
+        "modoPreparo": "Cozinhe as batatas, cebola e alho em água até ficarem bem macios. Bata tudo no liquidificador com um pouco da água do cozimento, até formar um creme liso. Volte o creme para a panela, adicione o peito de peru picado, se desejar, e a couve fatiada. Cozinhe por mais 5 minutos e sirva com um fio de azeite."
+    },
+    {
+        "id": 15,
+        "nome": "Mousse de Maracujá Fit",
+        "categoria": "Sobremesa",
+        "tags": [
+            "Saudável",
+            "Sem Açúcar Refinado",
+            "Vegetariano"
+        ],
+        "tempoPreparo": "15 min + geladeira",
+        "porcoes": 4,
+        "calorias": "150 kcal",
+        "imagem": "img/imag-receitas/mousse_maracuja.jpg",
+        "ingredientes": [
+            {
+                "nome": "Polpa de maracujá",
+                "quantidade": "1 xícara"
+            },
+            {
+                "nome": "Iogurte natural desnatado",
+                "quantidade": "1 xícara"
+            },
+            {
+                "nome": "Gelatina incolor sem sabor",
+                "quantidade": "1 envelope"
+            },
+            {
+                "nome": "Xilitol ou adoçante",
+                "quantidade": "a gosto"
+            }
+        ],
+        "modoPreparo": "Hidrate a gelatina conforme instruções da embalagem e dissolva em banho-maria. Bata no liquidificador a polpa de maracujá, o iogurte e o adoçante. Com o liquidificador ligado, adicione a gelatina dissolvida aos poucos. Distribua em taças e leve à geladeira por pelo menos 3 horas antes de servir."
+    },
+    {
+        "id": 16,
+        "nome": "Omelete de Forno com Espinafre",
+        "categoria": "Café da Manhã",
+        "tags": [
+            "Saudável",
+            "Econômico",
+            "Rico em Proteína"
+        ],
+        "tempoPreparo": "20 min",
+        "porcoes": 2,
+        "calorias": "180 kcal",
+        "imagem": "img/imag-receitas/omelete_forno.jpg",
+        "ingredientes": [
+            {
+                "nome": "Ovos",
+                "quantidade": "4 unidades"
+            },
+            {
+                "nome": "Espinafre picado",
+                "quantidade": "1 xícara"
+            },
+            {
+                "nome": "Cebola picada",
+                "quantidade": "1/2 unidade"
+            },
+            {
+                "nome": "Sal e pimenta",
+                "quantidade": "a gosto"
+            }
+        ],
+        "modoPreparo": "Bata os ovos com sal e pimenta. Misture o espinafre e a cebola picados. Despeje em um refratário untado e leve ao forno preaquecido a 180°C por cerca de 15 minutos, até firmar. Corte em fatias e sirva."
+    },
+    {
+        "id": 17,
+        "nome": "Arroz Integral com Lentilha",
+        "categoria": "Almoço e Janta",
+        "tags": [
+            "Saudável",
+            "Econômico",
+            "Vegano",
+            "Rico em Fibras"
+        ],
+        "tempoPreparo": "30 min",
+        "porcoes": 4,
+        "calorias": "220 kcal",
+        "imagem": "img/imag-receitas/arroz_com_lentilha.jpg",
+        "ingredientes": [
+            {
+                "nome": "Arroz integral",
+                "quantidade": "1 xícara"
+            },
+            {
+                "nome": "Lentilha",
+                "quantidade": "1 xícara"
+            },
+            {
+                "nome": "Cebola picada",
+                "quantidade": "1 unidade"
+            },
+            {
+                "nome": "Alho picado",
+                "quantidade": "2 dentes"
+            },
+            {
+                "nome": "Azeite",
+                "quantidade": "1 colher de sopa"
+            },
+            {
+                "nome": "Sal",
+                "quantidade": "a gosto"
+            }
+        ],
+        "modoPreparo": "Refogue a cebola e o alho no azeite. Adicione o arroz e a lentilha já lavados, misture bem. Cubra com água (cerca de duas vezes e meia o volume dos grãos) e cozinhe em fogo baixo até secar, por aproximadamente 25 minutos. Tempere com sal e sirva."
+    },
+    {
+        "id": 18,
+        "nome": "Sopa de Abóbora com Gengibre",
+        "categoria": "Almoço e Janta",
+        "tags": [
+            "Saudável",
+            "Econômico",
+            "Vegano",
+            "Sem Glúten"
+        ],
+        "tempoPreparo": "30 min",
+        "porcoes": 4,
+        "calorias": "150 kcal",
+        "imagem": "img/imag-receitas/sopa_abobora_gengibre.jpg",
+        "ingredientes": [
+            {
+                "nome": "Abóbora",
+                "quantidade": "1/2 unidade média"
+            },
+            {
+                "nome": "Cebola",
+                "quantidade": "1 unidade"
+            },
+            {
+                "nome": "Gengibre ralado",
+                "quantidade": "1 colher de chá"
+            },
+            {
+                "nome": "Azeite",
+                "quantidade": "1 colher de sopa"
+            },
+            {
+                "nome": "Sal e pimenta",
+                "quantidade": "a gosto"
+            }
+        ],
+        "modoPreparo": "Refogue a cebola no azeite até ficar transparente. Adicione a abóbora picada e cubra com água. Cozinhe até a abóbora ficar bem macia, cerca de 20 minutos. Bata tudo no liquidificador com o gengibre até formar um creme liso. Volte à panela, ajuste o sal e sirva quente."
+    },
+    {
+        "id": 19,
+        "nome": "Panqueca de Aveia Simples",
+        "categoria": "Café da Manhã",
+        "tags": [
+            "Saudável",
+            "Econômico",
+            "Vegetariano"
+        ],
+        "tempoPreparo": "15 min",
+        "porcoes": 2,
+        "calorias": "200 kcal",
+        "imagem": "img/imag-receitas/panqueca_aveia.jpg",
+        "ingredientes": [
+            {
+                "nome": "Aveia em flocos",
+                "quantidade": "1 xícara"
+            },
+            {
+                "nome": "Ovos",
+                "quantidade": "2 unidades"
+            },
+            {
+                "nome": "Leite",
+                "quantidade": "1/2 xícara"
+            },
+            {
+                "nome": "Fermento em pó",
+                "quantidade": "1 colher de chá"
+            },
+            {
+                "nome": "Canela em pó",
+                "quantidade": "1 pitada"
+            }
+        ],
+        "modoPreparo": "Bata todos os ingredientes no liquidificador até formar uma massa homogênea. Aqueça uma frigideira antiaderente e despeje pequenas porções, dourando dos dois lados. Sirva com banana fatiada ou mel por cima."
+    },
+    {
+        "id": 20,
+        "nome": "Salada de Repolho com Cenoura",
+        "categoria": "Almoço e Janta",
+        "tags": [
+            "Saudável",
+            "Econômico",
+            "Vegano",
+            "Rico em Fibras"
+        ],
+        "tempoPreparo": "10 min",
+        "porcoes": 4,
+        "calorias": "80 kcal",
+        "imagem": "img/imag-receitas/salada_repolho_cenoura.jpg",
+        "ingredientes": [
+            {
+                "nome": "Repolho fatiado fino",
+                "quantidade": "1/2 unidade"
+            },
+            {
+                "nome": "Cenoura ralada",
+                "quantidade": "1 unidade"
+            },
+            {
+                "nome": "Limão",
+                "quantidade": "1 unidade"
+            },
+            {
+                "nome": "Azeite",
+                "quantidade": "1 colher de sopa"
+            },
+            {
+                "nome": "Sal",
+                "quantidade": "a gosto"
+            }
+        ],
+        "modoPreparo": "Misture o repolho e a cenoura em uma tigela. Tempere com suco de limão, azeite e sal. Misture bem e deixe descansar por 10 minutos antes de servir, para murchar levemente e ficar mais macio."
+    },
+    {
+        "id": 21,
+        "nome": "Sardinha com Batata e Salada",
+        "categoria": "Almoço e Janta",
+        "tags": [
+            "Saudável",
+            "Econômico",
+            "Rico em Proteína"
+        ],
+        "tempoPreparo": "25 min",
+        "porcoes": 2,
+        "calorias": "320 kcal",
+        "imagem": "img/imag-receitas/sardinha_batata.jpg",
+        "ingredientes": [
+            {
+                "nome": "Sardinha em lata (ao molho de tomate)",
+                "quantidade": "1 lata"
+            },
+            {
+                "nome": "Batata cozida",
+                "quantidade": "2 unidades"
+            },
+            {
+                "nome": "Tomate picado",
+                "quantidade": "1 unidade"
+            },
+            {
+                "nome": "Cebola picada",
+                "quantidade": "1/2 unidade"
+            },
+            {
+                "nome": "Azeite",
+                "quantidade": "1 colher de sopa"
+            }
+        ],
+        "modoPreparo": "Cozinhe as batatas até ficarem macias e corte em cubos. Monte o prato com a batata, a sardinha e uma salada simples de tomate e cebola temperada com azeite. Sirva em temperatura ambiente ou levemente aquecido."
+    },
+    {
+        "id": 22,
+        "nome": "Banana Assada com Canela",
+        "categoria": "Sobremesa",
+        "tags": [
+            "Saudável",
+            "Econômico",
+            "Vegano",
+            "Sem Açúcar Refinado"
+        ],
+        "tempoPreparo": "20 min",
+        "porcoes": 2,
+        "calorias": "110 kcal",
+        "imagem": "img/imag-receitas/banana_assada.jpg",
+        "ingredientes": [
+            {
+                "nome": "Banana",
+                "quantidade": "2 unidades"
+            },
+            {
+                "nome": "Canela em pó",
+                "quantidade": "1 colher de chá"
+            },
+            {
+                "nome": "Mel (opcional)",
+                "quantidade": "1 colher de sopa"
+            }
+        ],
+        "modoPreparo": "Corte as bananas ao meio no sentido do comprimento, com casca. Coloque em uma assadeira, polvilhe canela e regue com mel, se desejar. Leve ao forno preaquecido a 200°C por cerca de 15 minutos, até ficarem macias. Sirva quente."
+    },
+    {
+        "id": 23,
+        "nome": "Pudim de Chia com Leite",
+        "categoria": "Sobremesa",
+        "tags": [
+            "Saudável",
+            "Econômico",
+            "Vegetariano",
+            "Sem Açúcar Refinado"
+        ],
+        "tempoPreparo": "10 min + geladeira",
+        "porcoes": 2,
+        "calorias": "160 kcal",
+        "imagem": "img/imag-receitas/pudim_chia.jpg",
+        "ingredientes": [
+            {
+                "nome": "Sementes de chia",
+                "quantidade": "3 colheres de sopa"
+            },
+            {
+                "nome": "Leite (ou leite vegetal)",
+                "quantidade": "1 xícara"
+            },
+            {
+                "nome": "Mel ou xilitol",
+                "quantidade": "1 colher de sopa"
+            },
+            {
+                "nome": "Fruta picada para decorar",
+                "quantidade": "a gosto"
+            }
+        ],
+        "modoPreparo": "Misture a chia com o leite e o mel em um pote com tampa. Mexa bem e deixe descansar na geladeira por pelo menos 3 horas (ou de um dia para o outro), até formar uma consistência de pudim. Decore com frutas picadas antes de servir."
+    },
+    {
+        "id": 24,
+        "nome": "Vitamina de Banana com Aveia",
+        "categoria": "Sucos e Vitaminas",
+        "tags": [
+            "Saudável",
+            "Econômico",
+            "Vegetariano"
+        ],
+        "tempoPreparo": "5 min",
+        "porcoes": 1,
+        "calorias": "210 kcal",
+        "imagem": "img/imag-receitas/vitamina_banana.jpg",
+        "ingredientes": [
+            {
+                "nome": "Banana",
+                "quantidade": "1 unidade"
+            },
+            {
+                "nome": "Aveia em flocos",
+                "quantidade": "2 colheres de sopa"
+            },
+            {
+                "nome": "Leite",
+                "quantidade": "250ml"
+            },
+            {
+                "nome": "Canela em pó",
+                "quantidade": "1 pitada"
+            }
+        ],
+        "modoPreparo": "Bata todos os ingredientes no liquidificador até ficar homogêneo. Sirva imediatamente, gelado ou em temperatura ambiente."
+    },
+    {
+        "id": 25,
+        "nome": "Suco de Laranja com Cenoura",
+        "categoria": "Sucos e Vitaminas",
+        "tags": [
+            "Saudável",
+            "Econômico",
+            "Vegano"
+        ],
+        "tempoPreparo": "5 min",
+        "porcoes": 2,
+        "calorias": "95 kcal",
+        "imagem": "img/imag-receitas/suco_laranja_cenoura.jpg",
+        "ingredientes": [
+            {
+                "nome": "Laranja",
+                "quantidade": "3 unidades"
+            },
+            {
+                "nome": "Cenoura",
+                "quantidade": "1 unidade"
+            },
+            {
+                "nome": "Gelo",
+                "quantidade": "a gosto"
+            }
+        ],
+        "modoPreparo": "Bata o suco das laranjas com a cenoura picada no liquidificador até ficar homogêneo. Coe se preferir uma textura mais líquida. Sirva gelado."
+    },
+    {
+        "id": 26,
+        "nome": "Vitamina de Manga com Iogurte",
+        "categoria": "Sucos e Vitaminas",
+        "tags": [
+            "Saudável",
+            "Vegetariano",
+            "Sem Açúcar Refinado"
+        ],
+        "tempoPreparo": "5 min",
+        "porcoes": 1,
+        "calorias": "180 kcal",
+        "imagem": "img/imag-receitas/vitamina_manga.jpg",
+        "ingredientes": [
+            {
+                "nome": "Manga madura",
+                "quantidade": "1 unidade"
+            },
+            {
+                "nome": "Iogurte natural",
+                "quantidade": "1/2 xícara"
+            },
+            {
+                "nome": "Água ou leite",
+                "quantidade": "1/2 xícara"
+            }
+        ],
+        "modoPreparo": "Bata a manga picada com o iogurte e a água (ou leite) no liquidificador até ficar cremoso. Sirva imediatamente, gelado."
+    },
+    {
+        "id": 27,
+        "nome": "Suco de Abacaxi com Hortelã",
+        "categoria": "Sucos e Vitaminas",
+        "tags": [
+            "Saudável",
+            "Econômico",
+            "Vegano",
+            "Detox"
+        ],
+        "tempoPreparo": "5 min",
+        "porcoes": 2,
+        "calorias": "70 kcal",
+        "imagem": "img/imag-receitas/suco_abacaxi_hortela.jpg",
+        "ingredientes": [
+            {
+                "nome": "Abacaxi picado",
+                "quantidade": "1 xícara"
+            },
+            {
+                "nome": "Folhas de hortelã",
+                "quantidade": "6 folhas"
+            },
+            {
+                "nome": "Água gelada",
+                "quantidade": "300ml"
+            }
+        ],
+        "modoPreparo": "Bata o abacaxi com a hortelã e a água no liquidificador. Coe e sirva bem gelado, com folhas de hortelã extras para decorar se desejar."
+    },
+    {
+        "id": 28,
+        "nome": "Suco de Melancia com Limão",
+        "categoria": "Sucos e Vitaminas",
+        "tags": [
+            "Saudável",
+            "Econômico",
+            "Vegano"
+        ],
+        "tempoPreparo": "5 min",
+        "porcoes": 2,
+        "calorias": "60 kcal",
+        "imagem": "img/imag-receitas/suco_melancia_limao.jpg",
+        "ingredientes": [
+            {
+                "nome": "Melancia picada",
+                "quantidade": "2 xícaras"
+            },
+            {
+                "nome": "Limão",
+                "quantidade": "1 unidade"
+            },
+            {
+                "nome": "Gelo",
+                "quantidade": "a gosto"
+            }
+        ],
+        "modoPreparo": "Bata a melancia com o suco do limão no liquidificador até ficar homogêneo. Sirva com bastante gelo."
+    },
+    {
+        "id": 29,
+        "nome": "Vitamina de Morango com Aveia",
+        "categoria": "Sucos e Vitaminas",
+        "tags": [
+            "Saudável",
+            "Vegetariano",
+            "Sem Açúcar Refinado"
+        ],
+        "tempoPreparo": "5 min",
+        "porcoes": 1,
+        "calorias": "190 kcal",
+        "imagem": "img/imag-receitas/vitamina_morango_aveia.jpg",
+        "ingredientes": [
+            {
+                "nome": "Morango",
+                "quantidade": "8 unidades"
+            },
+            {
+                "nome": "Aveia em flocos",
+                "quantidade": "2 colheres de sopa"
+            },
+            {
+                "nome": "Leite",
+                "quantidade": "250ml"
+            },
+            {
+                "nome": "Mel (opcional)",
+                "quantidade": "1 colher de chá"
+            }
+        ],
+        "modoPreparo": "Bata todos os ingredientes no liquidificador até ficar homogêneo e cremoso. Sirva imediatamente, gelado."
+    },
+    {
+        "id": 30,
+        "nome": "Legumes Assados Coloridos",
+        "categoria": "Almoço e Janta",
+        "tags": [
+            "Saudável",
+            "Vegano",
+            "Econômico",
+            "Sem Glúten"
+        ],
+        "tempoPreparo": "35 min",
+        "porcoes": 4,
+        "calorias": "140 kcal",
+        "imagem": "img/imag-receitas/legumes_assados.jpg",
+        "ingredientes": [
+            {
+                "nome": "Abobrinha",
+                "quantidade": "1 unidade"
+            },
+            {
+                "nome": "Berinjela",
+                "quantidade": "1 unidade"
+            },
+            {
+                "nome": "Pimentão",
+                "quantidade": "1 unidade"
+            },
+            {
+                "nome": "Cebola roxa",
+                "quantidade": "1 unidade"
+            },
+            {
+                "nome": "Azeite de oliva",
+                "quantidade": "2 colheres de sopa"
+            },
+            {
+                "nome": "Ervas e sal",
+                "quantidade": "a gosto"
+            }
+        ],
+        "modoPreparo": "Corte todos os legumes em pedaços médios e espalhe em uma assadeira. Tempere com azeite, sal e ervas a gosto. Leve ao forno preaquecido a 200°C por cerca de 25 minutos, até dourarem levemente. Sirva quente como acompanhamento ou prato principal leve."
+    },
+    {
+        "id": 31,
+        "nome": "Refogado de Abobrinha com Ovos",
+        "categoria": "Almoço e Janta",
+        "tags": [
+            "Saudável",
+            "Econômico",
+            "Vegetariano",
+            "Rico em Proteína"
+        ],
+        "tempoPreparo": "15 min",
+        "porcoes": 2,
+        "calorias": "210 kcal",
+        "imagem": "img/imag-receitas/refogado_abobrinhas_ovos.jpg",
+        "ingredientes": [
+            {
+                "nome": "Abobrinha ralada",
+                "quantidade": "2 unidades"
+            },
+            {
+                "nome": "Ovos",
+                "quantidade": "3 unidades"
+            },
+            {
+                "nome": "Cebola picada",
+                "quantidade": "1/2 unidade"
+            },
+            {
+                "nome": "Azeite",
+                "quantidade": "1 colher de sopa"
+            },
+            {
+                "nome": "Sal e pimenta",
+                "quantidade": "a gosto"
+            }
+        ],
+        "modoPreparo": "Refogue a cebola no azeite até dourar levemente. Adicione a abobrinha ralada e cozinhe por cerca de 5 minutos, até murchar. Acrescente os ovos batidos e mexa até cozinhar por completo, tipo um mexido. Tempere com sal e pimenta e sirva quente."
+    },
+    {
+        "id": 32,
+        "nome": "Salada de Frutas Colorida",
+        "categoria": "Sobremesa",
+        "tags": [
+            "Saudável",
+            "Vegano",
+            "Econômico",
+            "Sem Açúcar Refinado"
+        ],
+        "tempoPreparo": "10 min",
+        "porcoes": 4,
+        "calorias": "100 kcal",
+        "imagem": "img/imag-receitas/salada_frutas.jpg",
+        "ingredientes": [
+            {
+                "nome": "Maçã",
+                "quantidade": "1 unidade"
+            },
+            {
+                "nome": "Banana",
+                "quantidade": "1 unidade"
+            },
+            {
+                "nome": "Mamão",
+                "quantidade": "1/2 unidade"
+            },
+            {
+                "nome": "Uva",
+                "quantidade": "1 xícara"
+            },
+            {
+                "nome": "Suco de laranja",
+                "quantidade": "1/2 xícara"
+            },
+            {
+                "nome": "Hortelã para decorar",
+                "quantidade": "a gosto"
+            }
+        ],
+        "modoPreparo": "Corte todas as frutas em cubos pequenos e misture em uma tigela grande. Regue com o suco de laranja para dar sabor e evitar que a maçã e a banana escureçam. Leve à geladeira por 10 minutos e sirva decorada com folhas de hortelã."
+    },
+    {
+        "id": 33,
+        "nome": "Cuscuz Nordestino com Ovo",
+        "categoria": "Café da Manhã",
+        "tags": [
+            "Saudável",
+            "Nordestino",
+            "Econômico",
+            "Rico em Proteína"
+        ],
+        "tempoPreparo": "15 min",
+        "porcoes": 2,
+        "calorias": "220 kcal",
+        "imagem": "img/imag-receitas/cuscuz_ovo.jpg",
+        "ingredientes": [
+            {
+                "nome": "Flocão de milho (cuscuz)",
+                "quantidade": "1 xícara"
+            },
+            {
+                "nome": "Água quente",
+                "quantidade": "1 xícara"
+            },
+            {
+                "nome": "Sal",
+                "quantidade": "1 pitada"
+            },
+            {
+                "nome": "Ovos",
+                "quantidade": "2 unidades"
+            },
+            {
+                "nome": "Cebola picada",
+                "quantidade": "1/2 unidade"
+            }
+        ],
+        "modoPreparo": "Umedeça o flocão de milho com a água quente e o sal, misturando com um garfo até ficar soltinho. Coloque na cuscuzeira (ou no vapor de uma peneira sobre a panela) por cerca de 10 minutos, até cozinhar. Enquanto isso, refogue a cebola e frite os ovos. Desenforme o cuscuz e sirva com os ovos por cima."
+    },
+    {
+        "id": 34,
+        "nome": "Tapioca Recheada com Frango Desfiado",
+        "categoria": "Café da Manhã",
+        "tags": [
+            "Saudável",
+            "Nordestino",
+            "Sem Glúten",
+            "Rico em Proteína"
+        ],
+        "tempoPreparo": "20 min",
+        "porcoes": 2,
+        "calorias": "260 kcal",
+        "imagem": "img/imag-receitas/tapioca_frango.jpg",
+        "ingredientes": [
+            {
+                "nome": "Goma de tapioca hidratada",
+                "quantidade": "1 xícara"
+            },
+            {
+                "nome": "Peito de frango cozido e desfiado",
+                "quantidade": "150g"
+            },
+            {
+                "nome": "Tomate picado",
+                "quantidade": "1 unidade"
+            },
+            {
+                "nome": "Queijo coalho ralado (opcional)",
+                "quantidade": "2 colheres de sopa"
+            },
+            {
+                "nome": "Sal e cheiro-verde",
+                "quantidade": "a gosto"
+            }
+        ],
+        "modoPreparo": "Tempere o frango desfiado com o tomate, sal e cheiro-verde. Espalhe a goma de tapioca em uma frigideira antiaderente quente, formando uma camada fina. Quando começar a firmar, adicione o recheio de frango em metade da tapioca, dobre ao meio e deixe dourar dos dois lados."
+    },
+    {
+        "id": 35,
+        "nome": "Baião de Dois Light",
+        "categoria": "Almoço e Janta",
+        "tags": [
+            "Saudável",
+            "Nordestino",
+            "Econômico",
+            "Rico em Fibras"
+        ],
+        "tempoPreparo": "35 min",
+        "porcoes": 4,
+        "calorias": "290 kcal",
+        "imagem": "img/imag-receitas/baiao_de_dois.jpg",
+        "ingredientes": [
+            {
+                "nome": "Arroz integral",
+                "quantidade": "1 xícara"
+            },
+            {
+                "nome": "Feijão de corda (feijão verde) cozido",
+                "quantidade": "1 xícara"
+            },
+            {
+                "nome": "Queijo coalho picado",
+                "quantidade": "100g"
+            },
+            {
+                "nome": "Cebola picada",
+                "quantidade": "1 unidade"
+            },
+            {
+                "nome": "Alho picado",
+                "quantidade": "2 dentes"
+            },
+            {
+                "nome": "Coentro picado",
+                "quantidade": "a gosto"
+            },
+            {
+                "nome": "Azeite",
+                "quantidade": "1 colher de sopa"
+            }
+        ],
+        "modoPreparo": "Refogue a cebola e o alho no azeite. Adicione o arroz e refogue por 2 minutos, depois cubra com água e cozinhe até secar, cerca de 20 minutos. Misture o feijão de corda já cozido e o queijo coalho picado, mexendo em fogo baixo até o queijo amolecer levemente. Finalize com coentro fresco por cima."
+    },
+    {
+        "id": 36,
+        "nome": "Carne de Sol Light com Macaxeira",
+        "categoria": "Almoço e Janta",
+        "tags": [
+            "Saudável",
+            "Nordestino",
+            "Rico em Proteína",
+            "Sem Glúten"
+        ],
+        "tempoPreparo": "40 min (+ dessalgar)",
+        "porcoes": 3,
+        "calorias": "350 kcal",
+        "imagem": "img/imag-receitas/carne_sol_macaxeira.jpg",
+        "ingredientes": [
+            {
+                "nome": "Carne de sol dessalgada",
+                "quantidade": "400g"
+            },
+            {
+                "nome": "Macaxeira (mandioca)",
+                "quantidade": "500g"
+            },
+            {
+                "nome": "Cebola fatiada",
+                "quantidade": "1 unidade"
+            },
+            {
+                "nome": "Azeite de oliva",
+                "quantidade": "1 colher de sopa"
+            },
+            {
+                "nome": "Cheiro-verde",
+                "quantidade": "a gosto"
+            }
+        ],
+        "modoPreparo": "Deixe a carne de sol de molho na água por algumas horas antes, trocando a água, para dessalgar. Cozinhe a macaxeira até ficar macia. Grelhe a carne de sol em uma frigideira com um fio de azeite até dourar, e refogue a cebola por cima. Sirva a carne fatiada acompanhada da macaxeira cozida e cheiro-verde."
+    },
+    {
+        "id": 37,
+        "nome": "Arrumadinho de Charque Light",
+        "categoria": "Almoço e Janta",
+        "tags": [
+            "Saudável",
+            "Nordestino",
+            "Rico em Proteína"
+        ],
+        "tempoPreparo": "30 min (+ dessalgar)",
+        "porcoes": 3,
+        "calorias": "310 kcal",
+        "imagem": "img/imag-receitas/arrumadinho_charque.jpg",
+        "ingredientes": [
+            {
+                "nome": "Charque dessalgado e desfiado",
+                "quantidade": "300g"
+            },
+            {
+                "nome": "Feijão de corda cozido",
+                "quantidade": "1 xícara"
+            },
+            {
+                "nome": "Tomate picado",
+                "quantidade": "2 unidades"
+            },
+            {
+                "nome": "Cebola picada",
+                "quantidade": "1 unidade"
+            },
+            {
+                "nome": "Queijo coalho picado",
+                "quantidade": "80g"
+            },
+            {
+                "nome": "Azeite",
+                "quantidade": "1 colher de sopa"
+            }
+        ],
+        "modoPreparo": "Cozinhe o charque já dessalgado até ficar macio e desfie. Refogue rapidamente no azeite com um pouco da cebola. Monte o prato em camadas: feijão de corda, o charque refogado, e por cima o vinagrete de tomate e cebola com o queijo coalho picado."
+    },
+    {
+        "id": 38,
+        "nome": "Canjica Light (Munguzá)",
+        "categoria": "Sobremesa",
+        "tags": [
+            "Saudável",
+            "Nordestino",
+            "Vegetariano",
+            "Sem Açúcar Refinado"
+        ],
+        "tempoPreparo": "40 min",
+        "porcoes": 4,
+        "calorias": "190 kcal",
+        "imagem": "img/imag-receitas/canjica_light.jpg",
+        "ingredientes": [
+            {
+                "nome": "Milho para canjica (branco)",
+                "quantidade": "1 xícara"
+            },
+            {
+                "nome": "Leite desnatado",
+                "quantidade": "500ml"
+            },
+            {
+                "nome": "Canela em pau",
+                "quantidade": "1 unidade"
+            },
+            {
+                "nome": "Cravo",
+                "quantidade": "2 unidades"
+            },
+            {
+                "nome": "Xilitol ou adoçante",
+                "quantidade": "a gosto"
+            },
+            {
+                "nome": "Canela em pó para polvilhar",
+                "quantidade": "a gosto"
+            }
+        ],
+        "modoPreparo": "Deixe o milho de molho de um dia para o outro. Cozinhe em panela de pressão até ficar bem macio, cerca de 25 minutos. Adicione o leite, canela em pau, cravo e o adoçante, cozinhando em fogo baixo por mais 10 minutos, até engrossar levemente. Sirva morno, polvilhado com canela em pó."
+    },
+    {
+        "id": 39,
+        "nome": "Suco de Caju",
+        "categoria": "Sucos e Vitaminas",
+        "tags": [
+            "Saudável",
+            "Nordestino",
+            "Econômico",
+            "Vegano"
+        ],
+        "tempoPreparo": "5 min",
+        "porcoes": 2,
+        "calorias": "80 kcal",
+        "imagem": "img/imag-receitas/suco_caju.jpg",
+        "ingredientes": [
+            {
+                "nome": "Caju maduro",
+                "quantidade": "4 unidades"
+            },
+            {
+                "nome": "Água gelada",
+                "quantidade": "300ml"
+            }
+        ],
+        "modoPreparo": "Bata os cajus com a água no liquidificador. Coe bem para retirar as fibras, já que o caju costuma soltar bastante resíduo. Sirva gelado."
+    },
+    {
+        "id": 40,
+        "nome": "Vitamina de Graviola",
+        "categoria": "Sucos e Vitaminas",
+        "tags": [
+            "Saudável",
+            "Nordestino",
+            "Vegetariano",
+            "Sem Açúcar Refinado"
+        ],
+        "tempoPreparo": "5 min",
+        "porcoes": 2,
+        "calorias": "170 kcal",
+        "imagem": "img/imag-receitas/vitamina_graviola.jpg",
+        "ingredientes": [
+            {
+                "nome": "Polpa de graviola",
+                "quantidade": "1 xícara"
+            },
+            {
+                "nome": "Leite ou leite vegetal",
+                "quantidade": "300ml"
+            },
+            {
+                "nome": "Mel ou xilitol",
+                "quantidade": "1 colher de sopa"
+            }
+        ],
+        "modoPreparo": "Bata a polpa de graviola com o leite e o mel no liquidificador até ficar cremoso e homogêneo. Sirva gelado."
+    }
+]
