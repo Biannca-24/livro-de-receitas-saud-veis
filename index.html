@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+    <title>Receitas Saudáveis</title>
+</head>
+<body>
+    <main class="container">
+        <h1 onclick="voltarInicio()" title="Voltar para o início">Receitas Saudáveis</h1>
+        <p class="subtitle">Busque por nome do prato, categoria ou ingrediente</p>
+        <form class="search-form">
+            <input type="text" placeholder="Ex: frango, salada, açaí..." class="search-input">
+            <button class="search-button">Buscar</button>
+        </form>
+        <nav class="nav-tabs">
+            <button class="nav-tab active" id="tabTodas" onclick="mostrarTodas()">Todas as Receitas</button>
+            <button class="nav-tab" id="tabFavoritas" onclick="mostrarFavoritas()">❤️ Favoritas</button>
+        </nav>
+        <div class="recipe-list"></div>
+
+        <section class="food-tips">
+            <h2>Outros alimentos que fazem bem</h2>
+            <p class="food-tips-subtitle">Nem tudo precisa virar receita — esses itens também ajudam sem fugir da dieta.</p>
+            <div class="food-tips-grid">
+                <div class="food-tip-card">
+                    <span class="food-tip-emoji">🥑</span>
+                    <h3>Abacate</h3>
+                    <p>Rico em gorduras boas, ajuda na saciedade e dá cremosidade a vitaminas e pães.</p>
+                </div>
+                <div class="food-tip-card">
+                    <span class="food-tip-emoji">🌾</span>
+                    <h3>Aveia</h3>
+                    <p>Fonte de fibras que ajuda a controlar o açúcar no sangue e prolonga a saciedade.</p>
+                </div>
+                <div class="food-tip-card">
+                    <span class="food-tip-emoji">🥜</span>
+                    <h3>Castanhas</h3>
+                    <p>Um punhado por dia fornece gorduras boas, proteína e minerais como selênio e magnésio.</p>
+                </div>
+                <div class="food-tip-card">
+                    <span class="food-tip-emoji">🫒</span>
+                    <h3>Azeite de oliva</h3>
+                    <p>Substitui óleos refinados nas preparações e ajuda na absorção de vitaminas.</p>
+                </div>
+                <div class="food-tip-card">
+                    <span class="food-tip-emoji">🍵</span>
+                    <h3>Chá verde</h3>
+                    <p>Rico em antioxidantes, é uma boa alternativa ao café à tarde, sem açúcar.</p>
+                </div>
+                <div class="food-tip-card">
+                    <span class="food-tip-emoji">🫐</span>
+                    <h3>Frutas vermelhas</h3>
+                    <p>Morango, amora e mirtilo têm baixo índice glicêmico e são ótimas em iogurtes.</p>
+                </div>
+                <div class="food-tip-card">
+                    <span class="food-tip-emoji">🥚</span>
+                    <h3>Ovos</h3>
+                    <p>Proteína completa e barata, ótima em qualquer refeição do dia, não só no café da manhã.</p>
+                </div>
+                <div class="food-tip-card">
+                    <span class="food-tip-emoji">🫚</span>
+                    <h3>Gengibre e cúrcuma</h3>
+                    <p>Têm ação anti-inflamatória natural — vale adicionar em sucos, chás e refogados.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="modal-overlay" id="modalOverlay" onclick="fecharModalSeClicouFora(event)">
+        <div class="modal-content">
+            <button class="modal-close" onclick="fecharModal()">✕</button>
+            <div class="recipe-details" id="recipeDetails"></div>
+        </div>
+    </div>
+</body>
+<script src="./scripts.js"></script>
+</html>
