@@ -27,17 +27,6 @@ Projeto pessoal feito com **HTML, CSS e JavaScript puro**, sem frameworks, consu
 - JavaScript (Vanilla JS, sem frameworks)
 - JSON como banco de dados local
 
-## 🚀 Como rodar o projeto
-
-1. Clone o repositório:
-   ```bash
-   git clone https://github.com/SEU-USUARIO/receitas-saudaveis-brasil.git
-   ```
-2. Abra a pasta no VSCode
-3. Use a extensão **Live Server** para rodar o `index.html` (clique direito no arquivo → "Open with Live Server")
-
-> ⚠️ O projeto carrega um arquivo `recipes.json` local, então é necessário rodar com um servidor local (Live Server) — abrir o `index.html` direto pelo navegador (`file://`) não funciona.
-
 
 ## 📝 Aprendizados
 
@@ -49,9 +38,11 @@ Este projeto foi uma evolução de um buscador de receitas mais simples (consumi
 - UI com modal, abas de navegação e sistema de favoritos
 - Responsividade e otimização de performance (lazy loading de imagens)
 
-## 📄 Licença
 
+⚠️ Observação: As informações nutricionais e classificações apresentadas neste projeto são apenas dados demonstrativos utilizados para fins de desenvolvimento e estudo. Não devem ser consideradas orientação nutricional ou médica.
+
+## 📄 Licença
 Projeto de estudo, livre para uso e adaptação.
 
 
-⚠️ Observação: As informações nutricionais e classificações apresentadas neste projeto são apenas dados demonstrativos utilizados para fins de desenvolvimento e estudo. Não devem ser consideradas orientação nutricional ou médica.
+
