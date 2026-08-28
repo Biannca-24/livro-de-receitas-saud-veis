@@ -4,6 +4,8 @@ Buscador de receitas saudáveis brasileiras, com foco em pratos acessíveis, suc
 
 Projeto pessoal feito com **HTML, CSS e JavaScript puro**, sem frameworks, consumindo um banco de dados próprio em JSON.
 
+⚠️ Observação: As informações nutricionais e classificações apresentadas neste projeto são apenas dados demonstrativos utilizados para fins de desenvolvimento e estudo. Não devem ser consideradas orientação nutricional ou médica.
+
 ## ✨ Funcionalidades
 
 - 🔍 Busca por nome do prato, categoria, ingrediente ou tag (ex: "econômico", "vegano")
