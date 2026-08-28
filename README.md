@@ -31,9 +31,6 @@ Projeto pessoal feito com **HTML, CSS e JavaScript puro**, sem frameworks, consu
 
 > ⚠️ O projeto carrega um arquivo `recipes.json` local, então é necessário rodar com um servidor local (Live Server) — abrir o `index.html` direto pelo navegador (`file://`) não funciona.
 
-## 📸 Preview
-
-*(adicione aqui um print ou GIF do site funcionando)*
 
 ## 📝 Aprendizados
 
